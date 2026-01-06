@@ -1,0 +1,340 @@
+/* =====================
+   Base / Reset
+===================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+/* =====================
+   Dashboard Layout
+===================== */
+.dashboard {
+  padding: 1rem;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.dashboard h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* =====================
+   Cards
+===================== */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* =====================
+   Avatar
+===================== */
+.avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.avatar-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e5e7eb;
+}
+
+/* =====================
+   Profile Section
+===================== */
+h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.8rem;
+}
+
+.name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.edit-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* =====================
+   Buttons
+===================== */
+button {
+  font-size: 0.85rem;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #6366f1;
+  font-weight: 500;
+  padding: 0;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  width: 100%;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-size: 0.95rem;
+  border-radius: 14px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+/* =====================
+   Stats
+===================== */
+.card p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0;
+}
+
+/* =====================
+   Tablet (>= 768px)
+===================== */
+@media (min-width: 768px) {
+  .dashboard {
+    max-width: 720px;
+    padding: 2rem;
+  }
+
+  .avatar-img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .dashboard h1 {
+    font-size: 1.9rem;
+  }
+}
+
+/* =====================
+   Desktop (>= 1024px)
+===================== */
+@media (min-width: 1024px) {
+  .dashboard {
+    max-width: 900px;
+  }
+
+  .card {
+    padding: 1.6rem;
+  }
+}
+
+/* =====================
+   AUTH (LOGIN)
+===================== */
+.auth-page {
+  min-height: 100vh;
+  background: #2f2f2f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: #f6f7fb;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.auth-content {
+  padding: 1.5rem;
+}
+
+.auth-content h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.auth-content p {
+  margin-top: 0.4rem;
+  color: #555;
+}
+
+.google-btn {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.auth-illustration {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .auth-card {
+    max-width: 720px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .auth-illustration {
+    display: block;
+    background: url("/google-art.svg") center / cover no-repeat;
+  }
+}
+/* =========================
+   LOGIN – MOBILE FIRST
+========================= */
+
+.login-wrapper {
+  min-height: 100vh;
+  background: #f4f6fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Card */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content */
+.login-content {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-title {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.login-subtitle {
+  margin-top: 0.4rem;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* Google Button */
+.google-login-btn {
+  margin-top: 1.6rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.google-login-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.login-footer {
+  margin-top: 1.2rem;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* =========================
+   ILLUSTRATION (HIDDEN ON MOBILE)
+========================= */
+.login-illustration {
+  display: none;
+}
+
+/* =========================
+   TABLET & DESKTOP
+========================= */
+@media (min-width: 768px) {
+  .login-card {
+    max-width: 720px;
+    flex-direction: row;
+  }
+
+  .login-content {
+    width: 50%;
+    padding: 2.2rem;
+  }
+
+  .login-illustration {
+    display: block;
+    width: 50%;
+    background: url("/google-art.svg") center / cover no-repeat;
+  }
+}
